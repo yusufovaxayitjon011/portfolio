@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+.form_container {
+  text-align: center;
+}
+
+.input_container {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 23.5px;
+}
+
+.resume_btn {
+  background: #2563eb;
+  border: none;
+  padding: 8.5px 16px;
+  border-radius: 6px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: white;
+}
+
+.resume_name {
+  margin-top: 80.5px;
+  color: #2563eb;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 60px;
+  margin-bottom: 16px;
+}
+
+.designer_dev {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  margin-top: 0;
+  margin-bottom: 28px;
+}
+
+.designer_info {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  color: #1f2937;
+  margin: auto;
+  margin-bottom: 32px;
+  max-width: 608px;
+}
+
+.social_icons img {
+  margin-right: 32px;
+  margin-bottom: 52px;
+}
+
+.social_icons img:hover {
+  cursor: pointer;
+}
+
+.profile_img {
+  margin-bottom: 56px;
+}
+
+.input_container img:hover {
+  cursor: pointer;
+}
+
+.input_container input:hover {
+  cursor: pointer;
+}
+
+.input_container input:active {
+  box-shadow: 2px 2px 2px #2563eb;
+}
+
+.night-mode {
+  background-color: #111827;
+}
+
+.night-mode-h1 {
+  color: #5872a3;
+}
+
+.night-mode-designer-dev {
+  color: white;
+}
+
+.night-mode-designer-info {
+  color: #e5e7eb;
+}

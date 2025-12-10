@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* Bu yerda css kodi yoziladi  */
+    </style>
+  </head>
+  <script>
+    function nightMode() {
+      document.getElementById("body").classList.toggle("night-mode");
+      document.getElementById("h1").classList.toggle('night-mode-h1');
+      document.getElementById('designer_dev').classList.toggle("night-mode-designer-dev");
+      document.getElementById("designer_info").classList.toggle("night-mode-designer-info");
+    }
+    
+  </script>
+
+  <body id="body" class="form_container ">
+    <div class="input_container">
+      <img onclick="nightMode()" src="assets/icons/moon.svg" alt="moon image" />
+      <input
+        class="resume_btn"
+        type="button"
+        value="Resume"
+      />
+    </div>
+
+    <h1 id="h1" class="resume_name">Willy Fontenelle</h1>
+    <p id="designer_dev" class="designer_dev">Designer and developer</p>
+    <p id="designer_info" class="designer_info">
+      I am passionate about how design and technology come together, especially
+      involving design systems in digital products.
+    </p>
+    <div class="social_icons">
+      <img src="assets/icons/linkedin.svg" alt="linkedin image" />
+      <img src="assets/icons/github.svg" alt="github image" />
+      <img src="assets/icons/behance.svg" alt="behance image" />
+      <img src="assets/icons/medium.svg" alt="medium image" />
+    </div>
+    <img
+      class="profile_img"
+      src="assets/images/profile_img.png"
+      alt="profile image"
+    />
+  </body>
+</html>
